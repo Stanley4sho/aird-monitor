@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:14:14Z",
+  "updated_at": "2026-12-11T11:30:51Z",
   "series": [
     {
       "as_of": "2026-07-02T19:46:40Z",
@@ -3388,6 +3388,13 @@
       "supply_chain_revenue": 94.0,
       "hyperscaler_capex": 100.0,
       "market_confirmation": 3.8
+    },
+    {
+      "as_of": "2026-12-11T11:30:51Z",
+      "ai_rdm_score": 79.4,
+      "supply_chain_revenue": 97.0,
+      "hyperscaler_capex": 100.0,
+      "market_confirmation": 3.8
     }
   ],
   "tw_revenue_observations": {
@@ -3445,6 +3452,15 @@
         "yoy_growth_pct": 67.61651572185568,
         "mom_growth_pct": 1.7983688422282105,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 19751418,
+        "revenue_previous_month": 18986087,
+        "revenue_previous_year": 11541416,
+        "yoy_growth_pct": 71.13513627790559,
+        "mom_growth_pct": 4.031009654596021,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2383": [
@@ -3501,6 +3517,15 @@
         "yoy_growth_pct": 203.07515404377685,
         "mom_growth_pct": 13.656402518457215,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 26512098,
+        "revenue_previous_month": 24472758,
+        "revenue_previous_year": 8129128,
+        "yoy_growth_pct": 226.1370469255743,
+        "mom_growth_pct": 8.333102464381007,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2454": [
@@ -3557,6 +3582,15 @@
         "yoy_growth_pct": 5.765176122338701,
         "mom_growth_pct": -0.6748093759768252,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 71505078,
+        "revenue_previous_month": 55025656,
+        "revenue_previous_year": 46895680,
+        "yoy_growth_pct": 52.47689765880354,
+        "mom_growth_pct": 29.94861524231533,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2330": [
@@ -3613,6 +3647,15 @@
         "yoy_growth_pct": 59.709757600700904,
         "mom_growth_pct": 14.658949962741477,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 561906541,
+        "revenue_previous_month": 586890319,
+        "revenue_previous_year": 343613802,
+        "yoy_growth_pct": 63.52851303685409,
+        "mom_growth_pct": -4.256975654764549,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "6669": [
@@ -3669,6 +3712,15 @@
         "yoy_growth_pct": 80.93821997353727,
         "mom_growth_pct": -4.338146639858549,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 171565687,
+        "revenue_previous_month": 165131828,
+        "revenue_previous_year": 96885487,
+        "yoy_growth_pct": 77.08089447906681,
+        "mom_growth_pct": 3.8961955898653287,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "3711": [
@@ -3725,6 +3777,15 @@
         "yoy_growth_pct": 47.12520138680502,
         "mom_growth_pct": 0.5503818650621053,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 95029729,
+        "revenue_previous_month": 88615136,
+        "revenue_previous_year": 58819584,
+        "yoy_growth_pct": 61.56137554458053,
+        "mom_growth_pct": 7.238710325965081,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2308": [
@@ -3781,6 +3842,15 @@
         "yoy_growth_pct": 30.11771317738272,
         "mom_growth_pct": 14.169207827887169,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 71958955,
+        "revenue_previous_month": 74666163,
+        "revenue_previous_year": 50543404,
+        "yoy_growth_pct": 42.370614769040884,
+        "mom_growth_pct": -3.6257494576224576,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2345": [
@@ -3837,6 +3907,15 @@
         "yoy_growth_pct": 91.15506140307477,
         "mom_growth_pct": 10.555095995743612,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 46598799,
+        "revenue_previous_month": 44662669,
+        "revenue_previous_year": 22554331,
+        "yoy_growth_pct": 106.60687741081746,
+        "mom_growth_pct": 4.335007386146135,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2376": [
@@ -3893,6 +3972,15 @@
         "yoy_growth_pct": 136.72416140195128,
         "mom_growth_pct": 6.239028609838752,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 62952601,
+        "revenue_previous_month": 67036128,
+        "revenue_previous_year": 30729748,
+        "yoy_growth_pct": 104.85882604699525,
+        "mom_growth_pct": -6.0915317185383975,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ],
     "2356": [
@@ -3949,6 +4037,15 @@
         "yoy_growth_pct": 46.01524258223516,
         "mom_growth_pct": -18.927789446295836,
         "fetched_at": "2026-12-10T11:21:59Z"
+      },
+      {
+        "data_month": "2026-11",
+        "revenue_current": 85136298,
+        "revenue_previous_month": 79966204,
+        "revenue_previous_year": 52156348,
+        "yoy_growth_pct": 63.23285901842667,
+        "mom_growth_pct": 6.465348786594897,
+        "fetched_at": "2026-12-11T11:30:42Z"
       }
     ]
   }
