@@ -1,19 +1,30 @@
 {
-  "generated_at": "2026-12-13T09:46:28Z",
-  "stale": false,
+  "generated_at": "2026-12-13T10:05:57Z",
+  "stale": true,
   "sources": {
     "tw_revenue": {
-      "status": "ok",
-      "last_updated": "2026-12-13T09:35:21Z",
+      "status": "stale",
+      "last_updated": "2026-12-13T10:05:17Z",
       "source": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
-      "success_count": 10,
-      "missing": [],
-      "notes": [],
-      "raw_snapshot": "data/raw/tw_revenue_latest.csv"
+      "missing": [
+        "3037.TW",
+        "2383.TW",
+        "2454.TW",
+        "2330.TW",
+        "6669.TW",
+        "3711.TW",
+        "2308.TW",
+        "2345.TW",
+        "2376.TW",
+        "2356.TW"
+      ],
+      "notes": [
+        "HTTPSConnectionPool(host='mopsfin.twse.com.tw', port=443): Max retries exceeded with url: /opendata/t187ap05_L.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='mopsfin.twse.com.tw', port=443) at 0x7141a176d010>, 'Connection to mopsfin.twse.com.tw timed out. (connect timeout=30)'))"
+      ]
     },
     "sec_capex": {
       "status": "ok",
-      "last_updated": "2026-12-13T09:35:22Z",
+      "last_updated": "2026-12-13T10:05:47Z",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json",
       "success_count": 4,
       "missing": [],
@@ -37,7 +48,7 @@
     },
     "market_prices": {
       "status": "ok",
-      "last_updated": "2026-12-13T09:35:25Z",
+      "last_updated": "2026-12-13T10:05:49Z",
       "source": "Stooq / Yahoo Finance chart / Nasdaq historical",
       "success_count": 10,
       "missing": [],
