@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-15T15:59:17Z",
-  "ai_rdm_score": 86.7,
-  "aird_m_score": 86.7,
+  "as_of": "2026-12-15T16:53:05Z",
+  "ai_rdm_score": 87.0,
+  "aird_m_score": 87.0,
   "status": "強擴張",
   "status_band": "strong_expansion",
   "subscores": {
     "supply_chain_revenue": 97.0,
     "hyperscaler_capex": 100.0,
-    "market_confirmation": 40.4
+    "market_confirmation": 41.6
   },
   "warnings": {
     "slowdown": false,
@@ -555,14 +555,14 @@
       ]
     },
     "market_confirmation": {
-      "score": 40.4,
-      "basket_return_20d_pct": -6.46,
-      "benchmark_return_20d_pct": -4.55,
-      "spread_pct": -1.91,
+      "score": 41.6,
+      "basket_return_20d_pct": -5.8,
+      "benchmark_return_20d_pct": -4.13,
+      "spread_pct": -1.67,
       "benchmark": {
         "ticker": "QQQ",
-        "return_20d_pct": -4.55,
-        "last_close": 631.6300048828125,
+        "return_20d_pct": -4.13,
+        "last_close": 634.4312133789062,
         "last_date": "2026-12-15",
         "source": "yahoo",
         "status": "ok"
@@ -570,80 +570,80 @@
       "tickers": [
         {
           "ticker": "NVDA",
-          "return_20d_pct": -22.5,
-          "last_close": 120.80999755859375,
+          "return_20d_pct": -21.91,
+          "last_close": 121.73989868164062,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AMD",
-          "return_20d_pct": -18.95,
-          "last_close": 408.7229309082031,
+          "return_20d_pct": -17.87,
+          "last_close": 414.1700134277344,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AVGO",
-          "return_20d_pct": 5.39,
-          "last_close": 351.3800048828125,
+          "return_20d_pct": 6.87,
+          "last_close": 356.3100891113281,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "MU",
-          "return_20d_pct": 6.63,
-          "last_close": 766.6599731445312,
+          "return_20d_pct": 7.36,
+          "last_close": 771.9500122070312,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "TSM",
-          "return_20d_pct": -14.42,
-          "last_close": 318.5899963378906,
+          "return_20d_pct": -13.71,
+          "last_close": 321.239990234375,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ASML",
-          "return_20d_pct": -8.39,
-          "last_close": 1288.77001953125,
+          "return_20d_pct": -8.05,
+          "last_close": 1293.594970703125,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ANET",
-          "return_20d_pct": 2.66,
-          "last_close": 191.99000549316406,
+          "return_20d_pct": 3.56,
+          "last_close": 193.6699981689453,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "VRT",
-          "return_20d_pct": -8.39,
-          "last_close": 172.74000549316406,
+          "return_20d_pct": -8.85,
+          "last_close": 171.875,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "SMCI",
-          "return_20d_pct": -15.52,
-          "last_close": 21.145000457763672,
+          "return_20d_pct": -14.85,
+          "last_close": 21.313899993896484,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "LITE",
-          "return_20d_pct": 8.89,
-          "last_close": 594.533203125,
+          "return_20d_pct": 9.45,
+          "last_close": 597.5704956054688,
           "last_date": "2026-12-15",
           "source": "yahoo",
           "status": "ok"
