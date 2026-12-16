@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T09:47:11Z",
-  "stale": false,
+  "generated_at": "2026-12-16T10:29:31Z",
+  "stale": true,
   "sources": {
     "tw_revenue": {
       "status": "ok",
-      "last_updated": "2026-12-16T09:47:00Z",
+      "last_updated": "2026-12-16T10:13:55Z",
       "source": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
       "success_count": 10,
       "missing": [],
@@ -13,7 +13,7 @@
     },
     "sec_capex": {
       "status": "ok",
-      "last_updated": "2026-12-16T09:47:01Z",
+      "last_updated": "2026-12-16T10:13:56Z",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json",
       "success_count": 4,
       "missing": [],
@@ -36,12 +36,32 @@
       }
     },
     "market_prices": {
-      "status": "ok",
-      "last_updated": "2026-12-16T09:47:03Z",
+      "status": "stale",
+      "last_updated": "2026-12-16T10:13:58Z",
       "source": "Stooq / Yahoo Finance chart / Nasdaq historical",
-      "success_count": 10,
-      "missing": [],
-      "notes": []
+      "success_count": 2,
+      "missing": [
+        "AVGO",
+        "MU",
+        "TSM",
+        "ASML",
+        "ANET",
+        "VRT",
+        "SMCI",
+        "LITE",
+        "QQQ"
+      ],
+      "notes": [
+        "AVGO: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=avgo.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e18476d0>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "MU: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=mu.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1cce550>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/MU?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "TSM: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=tsm.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1844c10>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/TSM?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "ASML: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=asml.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e04575d0>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/ASML?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "ANET: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=anet.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e0454690>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/ANET?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "VRT: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vrt.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1845c90>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/VRT?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "SMCI: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=smci.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1ccd210>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/SMCI?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "LITE: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=lite.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1cceb50>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/LITE?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
+        "QQQ: stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=qqq.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1846350>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+      ]
     }
   }
 }

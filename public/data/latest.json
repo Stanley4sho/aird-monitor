@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T09:47:11Z",
+  "as_of": "2026-12-16T10:29:31Z",
   "ai_rdm_score": 82.7,
   "aird_m_score": 82.7,
   "status": "強擴張",
@@ -17,10 +17,12 @@
   "source_status": {
     "tw_revenue": "ok",
     "sec_capex": "ok",
-    "market_prices": "ok"
+    "market_prices": "stale"
   },
-  "stale": false,
-  "stale_components": [],
+  "stale": true,
+  "stale_components": [
+    "market_confirmation"
+  ],
   "details": {
     "supply_chain_revenue": {
       "score": 97.0,
@@ -556,16 +558,17 @@
     },
     "market_confirmation": {
       "score": 20.3,
-      "basket_return_20d_pct": -13.01,
-      "benchmark_return_20d_pct": -7.07,
-      "spread_pct": -5.94,
+      "basket_return_20d_pct": -23.74,
+      "benchmark_return_20d_pct": null,
+      "spread_pct": null,
       "benchmark": {
         "ticker": "QQQ",
-        "return_20d_pct": -7.07,
-        "last_close": 631.7999877929688,
-        "last_date": "2026-12-14",
-        "source": "yahoo",
-        "status": "ok"
+        "return_20d_pct": null,
+        "last_close": null,
+        "last_date": null,
+        "source": null,
+        "status": "error",
+        "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=qqq.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1846350>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/QQQ?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
       },
       "tickers": [
         {
@@ -586,67 +589,75 @@
         },
         {
           "ticker": "AVGO",
-          "return_20d_pct": 0.32,
-          "last_close": 348.1199951171875,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=avgo.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e18476d0>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/AVGO?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "MU",
-          "return_20d_pct": -4.97,
-          "last_close": 739.6500244140625,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=mu.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1cce550>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/MU?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "TSM",
-          "return_20d_pct": -18.69,
-          "last_close": 323.20001220703125,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=tsm.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1844c10>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/TSM?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "ASML",
-          "return_20d_pct": -14.95,
-          "last_close": 1271.5699462890625,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=asml.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e04575d0>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/ASML?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "ANET",
-          "return_20d_pct": -4.09,
-          "last_close": 189.22999572753906,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=anet.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e0454690>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/ANET?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "VRT",
-          "return_20d_pct": -15.54,
-          "last_close": 170.5800018310547,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=vrt.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1845c90>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/VRT?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "SMCI",
-          "return_20d_pct": -21.1,
-          "last_close": 21.200000762939453,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=smci.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1ccd210>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/SMCI?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         },
         {
           "ticker": "LITE",
-          "return_20d_pct": -3.62,
-          "last_close": 575.0499877929688,
-          "last_date": "2026-12-14",
-          "source": "yahoo",
-          "status": "ok"
+          "return_20d_pct": null,
+          "last_close": null,
+          "last_date": null,
+          "source": null,
+          "status": "error",
+          "note": "stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=lite.us&i=d&d1=20260729&d2=20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x72d5e1cceb50>, 'Connection to stooq.com timed out. (connect timeout=30)')); yahoo: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/LITE?range=4mo&interval=1d&events=history; nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
     }
