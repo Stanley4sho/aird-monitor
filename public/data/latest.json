@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-19T02:34:39Z",
-  "ai_rdm_score": 89.6,
-  "aird_m_score": 89.6,
+  "as_of": "2026-12-20T00:49:15Z",
+  "ai_rdm_score": 93.5,
+  "aird_m_score": 93.5,
   "status": "強擴張",
   "status_band": "strong_expansion",
   "subscores": {
     "supply_chain_revenue": 97.0,
     "hyperscaler_capex": 100.0,
-    "market_confirmation": 54.7
+    "market_confirmation": 74.4
   },
   "warnings": {
     "slowdown": false,
@@ -555,10 +555,10 @@
       ]
     },
     "market_confirmation": {
-      "score": 54.7,
-      "basket_return_20d_pct": 6.02,
+      "score": 74.4,
+      "basket_return_20d_pct": 9.98,
       "benchmark_return_20d_pct": 5.09,
-      "spread_pct": 0.93,
+      "spread_pct": 4.89,
       "benchmark": {
         "ticker": "QQQ",
         "return_20d_pct": 5.09,
@@ -570,81 +570,81 @@
       "tickers": [
         {
           "ticker": "NVDA",
-          "return_20d_pct": -8.59,
-          "last_close": 137.77000427246094,
-          "last_date": "2026-12-17",
+          "return_20d_pct": -3.11,
+          "last_close": 141.22000122070312,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AMD",
-          "return_20d_pct": -4.33,
-          "last_close": 507.17999267578125,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 4.83,
+          "last_close": 512.8400268554688,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AVGO",
-          "return_20d_pct": 9.89,
-          "last_close": 389.04998779296875,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 12.81,
+          "last_close": 391.04998779296875,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "MU",
-          "return_20d_pct": 21.91,
-          "last_close": 859.8099975585938,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 16.79,
+          "last_close": 806.3699951171875,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "TSM",
-          "return_20d_pct": -1.22,
-          "last_close": 357.07000732421875,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 1.16,
+          "last_close": 355.05999755859375,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ASML",
-          "return_20d_pct": 0.07,
-          "last_close": 1396.199951171875,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 5.77,
+          "last_close": 1434.4300537109375,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ANET",
-          "return_20d_pct": 13.27,
-          "last_close": 219.6699981689453,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 19.31,
+          "last_close": 226.1999969482422,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "VRT",
-          "return_20d_pct": -2.08,
-          "last_close": 190.3300018310547,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 3.74,
+          "last_close": 191.80999755859375,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "SMCI",
-          "return_20d_pct": 4.39,
-          "last_close": 25.440000534057617,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 9.31,
+          "last_close": 26.059999465942383,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "LITE",
-          "return_20d_pct": 26.92,
-          "last_close": 699.4199829101562,
-          "last_date": "2026-12-17",
+          "return_20d_pct": 29.16,
+          "last_close": 691.1900024414062,
+          "last_date": "2026-12-18",
           "source": "yahoo",
           "status": "ok"
         }
