@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T02:26:45Z",
+  "generated_at": "2026-12-24T03:31:08Z",
   "stale": false,
   "sources": {
     "tw_revenue": {
       "status": "ok",
-      "last_updated": "2026-12-24T02:26:31Z",
+      "last_updated": "2026-12-24T03:30:54Z",
       "source": "https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
       "success_count": 10,
       "missing": [],
@@ -13,7 +13,7 @@
     },
     "sec_capex": {
       "status": "ok",
-      "last_updated": "2026-12-24T02:26:33Z",
+      "last_updated": "2026-12-24T03:30:56Z",
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json",
       "success_count": 4,
       "missing": [],
@@ -37,7 +37,7 @@
     },
     "market_prices": {
       "status": "ok",
-      "last_updated": "2026-12-24T02:26:36Z",
+      "last_updated": "2026-12-24T03:31:00Z",
       "source": "Stooq / Yahoo Finance chart / Nasdaq historical",
       "success_count": 10,
       "missing": [],
