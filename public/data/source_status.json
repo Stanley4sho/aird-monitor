@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T20:05:59Z",
+  "generated_at": "2026-12-24T00:50:35Z",
   "stale": true,
   "sources": {
     "tw_revenue": {
       "status": "stale",
-      "last_updated": "2026-12-23T03:26:52Z",
+      "last_updated": "2026-12-23T20:05:59Z",
       "source": "previous latest.json",
       "missing": [],
       "notes": [
@@ -13,7 +13,7 @@
     },
     "sec_capex": {
       "status": "stale",
-      "last_updated": "2026-12-23T03:26:52Z",
+      "last_updated": "2026-12-23T20:05:59Z",
       "source": "previous latest.json",
       "missing": [],
       "notes": [
@@ -22,7 +22,7 @@
     },
     "market_prices": {
       "status": "ok",
-      "last_updated": "2026-12-23T20:05:52Z",
+      "last_updated": "2026-12-24T00:39:30Z",
       "source": "Stooq / Yahoo Finance chart / Nasdaq historical",
       "success_count": 10,
       "missing": [],
