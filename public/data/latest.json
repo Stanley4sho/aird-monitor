@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T02:26:23Z",
+  "as_of": "2026-12-25T03:14:27Z",
   "ai_rdm_score": 98.7,
   "aird_m_score": 98.7,
   "status": "強擴張",
@@ -556,95 +556,95 @@
     },
     "market_confirmation": {
       "score": 100.0,
-      "basket_return_20d_pct": 16.53,
-      "benchmark_return_20d_pct": 6.32,
-      "spread_pct": 10.21,
+      "basket_return_20d_pct": 17.94,
+      "benchmark_return_20d_pct": 7.59,
+      "spread_pct": 10.35,
       "benchmark": {
         "ticker": "QQQ",
-        "return_20d_pct": 6.32,
-        "last_close": 677.260009765625,
-        "last_date": "2026-12-23",
+        "return_20d_pct": 7.59,
+        "last_close": 680.8400268554688,
+        "last_date": "2026-12-24",
         "source": "yahoo",
         "status": "ok"
       },
       "tickers": [
         {
           "ticker": "NVDA",
-          "return_20d_pct": -9.23,
-          "last_close": 140.80999755859375,
-          "last_date": "2026-12-23",
+          "return_20d_pct": -4.85,
+          "last_close": 141.8300018310547,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AMD",
-          "return_20d_pct": 17.99,
-          "last_close": 487.6199951171875,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 18.49,
+          "last_close": 481.1000061035156,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AVGO",
-          "return_20d_pct": 32.98,
-          "last_close": 399.6499938964844,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 32.66,
+          "last_close": 398.3800048828125,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "MU",
-          "return_20d_pct": 22.43,
-          "last_close": 771.030029296875,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 26.43,
+          "last_close": 760.1900024414062,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "TSM",
-          "return_20d_pct": 0.5,
-          "last_close": 349.8500061035156,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 2.0,
+          "last_close": 348.1099853515625,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ASML",
-          "return_20d_pct": 2.17,
-          "last_close": 1365.010009765625,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 3.18,
+          "last_close": 1344.5400390625,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ANET",
-          "return_20d_pct": 37.54,
-          "last_close": 231.8300018310547,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 43.02,
+          "last_close": 234.5399932861328,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "VRT",
-          "return_20d_pct": 7.57,
-          "last_close": 186.97000122070312,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 7.03,
+          "last_close": 185.5500030517578,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "SMCI",
-          "return_20d_pct": 21.13,
-          "last_close": 27.399999618530273,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 18.75,
+          "last_close": 27.68000030517578,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "LITE",
-          "return_20d_pct": 32.2,
-          "last_close": 643.989990234375,
-          "last_date": "2026-12-23",
+          "return_20d_pct": 32.68,
+          "last_close": 632.3300170898438,
+          "last_date": "2026-12-24",
           "source": "yahoo",
           "status": "ok"
         }
