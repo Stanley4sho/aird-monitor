@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-30T03:35:08Z",
-  "ai_rdm_score": 93.8,
-  "aird_m_score": 93.8,
+  "as_of": "2026-12-30T23:41:41Z",
+  "ai_rdm_score": 89.6,
+  "aird_m_score": 89.6,
   "status": "強擴張",
   "status_band": "strong_expansion",
   "subscores": {
     "supply_chain_revenue": 97.0,
     "hyperscaler_capex": 100.0,
-    "market_confirmation": 75.6
+    "market_confirmation": 54.5
   },
   "warnings": {
     "slowdown": false,
@@ -15,12 +15,15 @@
   },
   "interpretation_for_00988a": "目前 AI 基建需求仍在擴張，對 00988A 的產業主軸偏正面，但仍需觀察市場價格是否過熱。",
   "source_status": {
-    "tw_revenue": "ok",
-    "sec_capex": "ok",
+    "tw_revenue": "stale",
+    "sec_capex": "stale",
     "market_prices": "ok"
   },
-  "stale": false,
-  "stale_components": [],
+  "stale": true,
+  "stale_components": [
+    "hyperscaler_capex",
+    "supply_chain_revenue"
+  ],
   "details": {
     "supply_chain_revenue": {
       "score": 97.0,
@@ -555,96 +558,96 @@
       ]
     },
     "market_confirmation": {
-      "score": 75.6,
-      "basket_return_20d_pct": 7.83,
-      "benchmark_return_20d_pct": 2.7,
-      "spread_pct": 5.13,
+      "score": 54.5,
+      "basket_return_20d_pct": 1.03,
+      "benchmark_return_20d_pct": 0.12,
+      "spread_pct": 0.91,
       "benchmark": {
         "ticker": "QQQ",
-        "return_20d_pct": 2.7,
-        "last_close": 674.719970703125,
-        "last_date": "2026-12-29",
+        "return_20d_pct": 0.12,
+        "last_close": 669.6300048828125,
+        "last_date": "2026-12-30",
         "source": "yahoo",
         "status": "ok"
       },
       "tickers": [
         {
           "ticker": "NVDA",
-          "return_20d_pct": -8.01,
-          "last_close": 140.11000061035156,
-          "last_date": "2026-12-29",
+          "return_20d_pct": -12.63,
+          "last_close": 136.6699981689453,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AMD",
-          "return_20d_pct": 11.49,
-          "last_close": 476.95001220703125,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 2.02,
+          "last_close": 473.04998779296875,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "AVGO",
-          "return_20d_pct": 22.95,
-          "last_close": 397.9800109863281,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 15.37,
+          "last_close": 393.69000244140625,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "MU",
-          "return_20d_pct": 3.19,
-          "last_close": 712.3499755859375,
-          "last_date": "2026-12-29",
+          "return_20d_pct": -4.54,
+          "last_close": 698.219970703125,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "TSM",
-          "return_20d_pct": -5.94,
-          "last_close": 342.5899963378906,
-          "last_date": "2026-12-29",
+          "return_20d_pct": -9.48,
+          "last_close": 341.3800048828125,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ASML",
-          "return_20d_pct": 4.49,
-          "last_close": 1375.280029296875,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 2.64,
+          "last_close": 1367.6700439453125,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "ANET",
-          "return_20d_pct": 27.78,
-          "last_close": 232.72000122070312,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 19.18,
+          "last_close": 233.24000549316406,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "VRT",
-          "return_20d_pct": -2.29,
-          "last_close": 183.4499969482422,
-          "last_date": "2026-12-29",
+          "return_20d_pct": -10.89,
+          "last_close": 180.5800018310547,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "SMCI",
-          "return_20d_pct": 10.77,
-          "last_close": 26.34000015258789,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 1.72,
+          "last_close": 26.06999969482422,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         },
         {
           "ticker": "LITE",
-          "return_20d_pct": 13.83,
-          "last_close": 626.9299926757812,
-          "last_date": "2026-12-29",
+          "return_20d_pct": 6.9,
+          "last_close": 620.4099731445312,
+          "last_date": "2026-12-30",
           "source": "yahoo",
           "status": "ok"
         }
