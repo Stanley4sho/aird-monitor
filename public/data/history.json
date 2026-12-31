@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:45:25Z",
+  "updated_at": "2026-12-31T20:59:39Z",
   "series": [
     {
       "as_of": "2026-07-02T19:46:40Z",
@@ -3836,6 +3836,13 @@
       "supply_chain_revenue": 97.0,
       "hyperscaler_capex": 100.0,
       "market_confirmation": 54.5
+    },
+    {
+      "as_of": "2026-12-31T20:59:39Z",
+      "ai_rdm_score": 88.9,
+      "supply_chain_revenue": 97.0,
+      "hyperscaler_capex": 100.0,
+      "market_confirmation": 51.4
     }
   ],
   "tw_revenue_observations": {
